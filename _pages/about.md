@@ -28,7 +28,7 @@ I am currently involved in efforts to model mass-asymmetric binaries accurately 
 
 I was previously a postdoc at the Insitute for Gravitational Wave Astronomy in Birmingham, during which time I developed SEOBNRv5PHM_NNSur7dq10, a GPU-accelerated reduced-order surrogate of the precessing SEOBNRv5PHM waveform model, utilising artificial neural networks for parameter space interpolation.
 
-I am a core member of the LISA Consortium, member of the Einstein Telescope Collaboration, and former member of the LIGO Scientific Collaboration.
+I am a core member of the <a href="https://www.self-force.org/">Multiscale Self-Force Collaboration</a>, core member of the LISA Consortium, and a member of the Einstein Telescope Collaboration. I was formerly a member of the LIGO Scientific Collaboration.
 
 Academic Positions
 ------
