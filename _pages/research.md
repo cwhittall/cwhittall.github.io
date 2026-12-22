@@ -84,7 +84,7 @@ The landmark first direct detection of gravitational waves by the LIGO and Virgo
         <div class="content">
             <p>Gravitational self-force (GSF) is an approach for modelling the general relativistic dynamics of binary systems where one object is significantly more massive than the other. The primary astrophysical application of GSF is in the modelling of intermediate and extreme mass-ratio inspirals (IMRIs and EMRIs), promising classes of observational targets for the planned space-based gravitational wave detector, LISA. </p>
 
-            
+            <p>GSF is a perturbative approach in which quantities are expanded in powers of the small mass ratio between the two bodies, and phase-accurate EMRI models require us to include effects through second order in the mass ratio (the first <i>post-adiabatic</i> order). My current research involves contributing to these second-order self-force calculations, in particular the construction of the second-order source from the first-order metric perturbation.  </p>
         </div>
     </div>
 
